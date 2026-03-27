@@ -1,0 +1,29 @@
+{
+  "description": "Equivalence factors for relatable comparisons. Sources: EPA, EIA, USGS.",
+  "source_urls": [
+    "https://www.epa.gov/energy/greenhouse-gas-equivalencies-calculator",
+    "https://www.eia.gov/tools/faqs/faq.php?id=97&t=3",
+    "https://www.usgs.gov/special-topics/water-science-school/science/water-qa-how-much-water-do-i-use-home-each-day"
+  ],
+  "equivalences": {
+    "kwh_per_us_home_per_year": 10500,
+    "liters_per_us_person_per_day": 300,
+    "liters_per_olympic_pool": 2500000,
+    "trees_absorb_kg_co2_per_year": 21,
+    "kg_co2_per_mile_driven": 0.4,
+    "kg_co2_per_us_flight_roundtrip_ny_la": 900,
+    "kwh_per_ev_charge": 60,
+    "kwh_per_year_us_fridge": 500,
+    "gallons_per_shower_8min": 64,
+    "liters_per_shower_8min": 242
+  },
+  "computed_examples": {
+    "ai_500twh_homes_powered_millions": 47.6,
+    "ai_538bl_water_olympic_pools": 215200,
+    "ai_56mt_co2_trees_needed_billions": 2.67,
+    "ai_56mt_co2_flights_ny_la_millions": 62.2,
+    "daily_30_queries_annual_kwh": 2.63,
+    "daily_30_queries_annual_co2_kg": 0.33,
+    "daily_30_queries_annual_water_liters": 2.85
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "description": "Country electricity consumption (TWh, 2023). Source: World Bank, IEA Key World Energy Statistics.",
+  "source_url": "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC",
+  "last_updated": "2024-12-01",
+  "data": [
+    { "name": "China", "iso": "CHN", "electricity_twh": 9200 },
+    { "name": "United States", "iso": "USA", "electricity_twh": 4100 },
+    { "name": "India", "iso": "IND", "electricity_twh": 1900 },
+    { "name": "Japan", "iso": "JPN", "electricity_twh": 930 },
+    { "name": "Russia", "iso": "RUS", "electricity_twh": 1100 },
+    { "name": "Germany", "iso": "DEU", "electricity_twh": 510 },
+    { "name": "Brazil", "iso": "BRA", "electricity_twh": 625 },
+    { "name": "South Korea", "iso": "KOR", "electricity_twh": 590 },
+    { "name": "France", "iso": "FRA", "electricity_twh": 445 },
+    { "name": "United Kingdom", "iso": "GBR", "electricity_twh": 295 },
+    { "name": "Italy", "iso": "ITA", "electricity_twh": 300 },
+    { "name": "Argentina", "iso": "ARG", "electricity_twh": 140 },
+    { "name": "Netherlands", "iso": "NLD", "electricity_twh": 115 },
+    { "name": "Sweden", "iso": "SWE", "electricity_twh": 135 },
+    { "name": "Norway", "iso": "NOR", "electricity_twh": 130 },
+    { "name": "Ireland", "iso": "IRL", "electricity_twh": 32 },
+    { "name": "New Zealand", "iso": "NZL", "electricity_twh": 42 },
+    { "name": "AI Data Centers (2024)", "iso": "AI", "electricity_twh": 500, "highlight": true },
+    { "name": "Bitcoin Mining (2024)", "iso": "BTC", "electricity_twh": 160, "highlight": true }
+  ]
+}

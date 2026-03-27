@@ -1,0 +1,19 @@
+{
+  "description": "Annual CO2 emissions by industry (Mt CO2eq). Sources: IEA, IATA, Cambridge Bitcoin, Nature Sustainability.",
+  "source_urls": [
+    "https://www.iea.org/reports/co2-emissions-in-2024",
+    "https://www.iata.org/en/programs/environment/climate-change/",
+    "https://www.nature.com/articles/s41893-025-01681-y"
+  ],
+  "last_updated": "2025-06-01",
+  "data": [
+    { "name": "Steel Production", "carbon_mt": 2800, "source": "IEA 2024" },
+    { "name": "Cement Production", "carbon_mt": 2300, "source": "IEA 2024" },
+    { "name": "Aviation", "carbon_mt": 920, "source": "IATA 2024" },
+    { "name": "Shipping", "carbon_mt": 710, "source": "IMO 2024" },
+    { "name": "All Data Centers", "carbon_mt": 330, "source": "IEA 2024" },
+    { "name": "AI (estimated)", "carbon_mt": 56, "range_low": 33, "range_high": 80, "source": "Nature Sustainability 2025", "highlight": true },
+    { "name": "Bitcoin Mining", "carbon_mt": 85, "source": "Cambridge 2024" },
+    { "name": "Global Streaming", "carbon_mt": 55, "source": "IEA 2024" }
+  ]
+}

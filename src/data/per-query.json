@@ -1,0 +1,23 @@
+{
+  "description": "Per-query environmental impact of AI inference. Source: Google Cloud 2025 paper on measuring environmental impact of AI inference.",
+  "source_url": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference/",
+  "last_updated": "2025-06-01",
+  "ai_query": {
+    "energy_wh": 0.24,
+    "carbon_gco2e": 0.03,
+    "water_ml": 0.26,
+    "label": "Median AI text prompt (Gemini)"
+  },
+  "google_search": {
+    "energy_wh": 0.024,
+    "carbon_gco2e": 0.003,
+    "water_ml": 0.026,
+    "label": "Standard Google Search"
+  },
+  "comparisons": {
+    "ai_vs_search_energy_ratio": 10,
+    "ai_vs_search_carbon_ratio": 10,
+    "queries_per_day_avg_user": 30,
+    "global_ai_queries_per_day_estimate": 1000000000
+  }
+}

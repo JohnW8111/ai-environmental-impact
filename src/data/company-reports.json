@@ -1,0 +1,60 @@
+{
+  "description": "Tech company sustainability metrics. Sources: Annual sustainability/environmental reports.",
+  "source_urls": {
+    "google": "https://sustainability.google/reports/google-2025-environmental-report/",
+    "microsoft": "https://www.microsoft.com/en-us/corporate-responsibility/sustainability/report",
+    "amazon": "https://sustainability.aboutamazon.com/reporting",
+    "meta": "https://sustainability.meta.com/"
+  },
+  "last_updated": "2025-09-01",
+  "companies": [
+    {
+      "id": "google",
+      "name": "Google",
+      "year": 2024,
+      "total_energy_twh": 25.3,
+      "data_center_energy_twh": 18.3,
+      "carbon_mt_co2e": 14.3,
+      "water_billion_liters": 22.5,
+      "renewable_pct": 64,
+      "pue": 1.1,
+      "notes": "Scope 1+2+3. Carbon increased 48% since 2019 due to AI expansion."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "year": 2024,
+      "total_energy_twh": 23.0,
+      "data_center_energy_twh": 16.8,
+      "carbon_mt_co2e": 15.4,
+      "water_billion_liters": 27.6,
+      "renewable_pct": 100,
+      "pue": 1.18,
+      "notes": "Scope 1+2+3. Claims 100% renewable energy purchases. Emissions rose 29% since 2020."
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon (AWS)",
+      "year": 2024,
+      "total_energy_twh": 32.5,
+      "data_center_energy_twh": 22.0,
+      "carbon_mt_co2e": 19.2,
+      "water_billion_liters": 32.1,
+      "renewable_pct": 100,
+      "pue": 1.15,
+      "notes": "Scope 1+2+3. AWS is largest cloud provider. Claims 100% renewable match."
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "year": 2024,
+      "total_energy_twh": 14.6,
+      "data_center_energy_twh": 10.2,
+      "carbon_mt_co2e": 8.7,
+      "water_billion_liters": 10.4,
+      "renewable_pct": 100,
+      "pue": 1.08,
+      "notes": "Scope 1+2+3. Smallest footprint of Big 4 but growing fastest due to Llama training."
+    }
+  ]
+}

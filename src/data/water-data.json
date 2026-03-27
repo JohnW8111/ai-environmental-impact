@@ -1,0 +1,33 @@
+{
+  "description": "Water consumption comparisons. Sources: UN FAO AQUASTAT, Digiconomist, USGS.",
+  "source_urls": [
+    "https://www.fao.org/aquastat/en/",
+    "https://digiconomist.net/the-hidden-carbon-and-water-costs-of-ai/",
+    "https://www.usgs.gov/mission-areas/water-resources/science/water-use-united-states"
+  ],
+  "last_updated": "2025-06-01",
+  "ai_water": {
+    "annual_billion_liters_low": 312.5,
+    "annual_billion_liters_high": 764.6,
+    "annual_billion_liters_mid": 538,
+    "source": "Digiconomist/Patterns 2025",
+    "year": 2025
+  },
+  "city_daily_billion_liters": [
+    { "name": "New York City", "daily_bl": 3.8, "annual_bl": 1387 },
+    { "name": "Los Angeles", "daily_bl": 2.1, "annual_bl": 766 },
+    { "name": "London", "daily_bl": 2.6, "annual_bl": 949 },
+    { "name": "Phoenix", "daily_bl": 0.95, "annual_bl": 347 },
+    { "name": "Denver", "daily_bl": 0.46, "annual_bl": 168 },
+    { "name": "San Francisco", "daily_bl": 0.32, "annual_bl": 117 },
+    { "name": "Portland", "daily_bl": 0.28, "annual_bl": 102 },
+    { "name": "Salt Lake City", "daily_bl": 0.24, "annual_bl": 88 }
+  ],
+  "country_annual_withdrawal_billion_liters": [
+    { "name": "India", "annual_bl": 647000 },
+    { "name": "United States", "annual_bl": 444800 },
+    { "name": "Netherlands", "annual_bl": 10540 },
+    { "name": "Denmark", "annual_bl": 6090 },
+    { "name": "Ireland", "annual_bl": 810 }
+  ]
+}

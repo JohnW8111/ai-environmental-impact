@@ -1,65 +1,106 @@
-import Image from "next/image";
+"use client";
+
+import { useState, useEffect } from "react";
+import { ViewToggle } from "@/components/layout/ViewToggle";
+import { StatCard } from "@/components/cards/StatCard";
+import { PersonalScale } from "@/components/sections/PersonalScale";
+import { NationalScale } from "@/components/sections/NationalScale";
+import { OpportunityCostSection } from "@/components/sections/OpportunityCostSection";
+import { TrendsOverTime } from "@/components/sections/TrendsOverTime";
+import { CompanyComparison } from "@/components/sections/CompanyComparison";
+import { LiveGrid } from "@/components/sections/LiveGrid";
+import { ModelEfficiency } from "@/components/sections/ModelEfficiency";
+import { LoadingSkeleton } from "@/components/shared/LoadingSkeleton";
+import { METRIC_COLORS } from "@/lib/constants";
+import type { ViewScale, OverviewStats } from "@/lib/types";
+import { formatWithCommas } from "@/lib/format";
 
 export default function Home() {
+  const [view, setView] = useState<ViewScale>("personal");
+  const [stats, setStats] = useState<OverviewStats | null>(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    fetch("/api/overview")
+      .then((r) => r.json())
+      .then(setStats)
+      .catch(() => {})
+      .finally(() => setLoading(false));
+  }, []);
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="space-y-10">
+      {/* Hero overview stats */}
+      <section id="overview">
+        <div className="mb-6">
+          <h2 className="text-2xl font-bold text-gray-100 mb-2">
+            The Environmental Cost of AI
+          </h2>
+          <p className="text-sm text-gray-400 max-w-2xl">
+            AI is transforming every industry — but its environmental footprint
+            is growing fast. Here are the numbers, in context.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+
+        {loading || !stats ? (
+          <LoadingSkeleton rows={3} />
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <StatCard
+              label="AI Energy Consumption"
+              value={formatWithCommas(stats.aiEnergyTwh)}
+              unit="TWh/year"
+              color={METRIC_COLORS.energy}
+              subtext={`${formatWithCommas(stats.totalDcEnergyTwh)} TWh total data centers (${stats.dataYear})`}
+              icon={
+                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              }
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <StatCard
+              label="AI Carbon Emissions"
+              value={stats.aiCarbonMt.toString()}
+              unit="Mt CO2eq/year"
+              color={METRIC_COLORS.carbon}
+              subtext={`Range: ${stats.aiCarbonLow}–${stats.aiCarbonHigh} Mt (est. 2025)`}
+              icon={
+                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                </svg>
+              }
+            />
+            <StatCard
+              label="AI Water Consumption"
+              value={formatWithCommas(stats.aiWaterBillionLiters)}
+              unit="billion liters/year"
+              color={METRIC_COLORS.water}
+              subtext={`Range: ${stats.aiWaterLow}–${stats.aiWaterHigh} B liters (est. 2025)`}
+              icon={
+                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2c-5.33 4.55-8 8.48-8 11.8 0 4.98 3.8 8.2 8 8.2s8-3.22 8-8.2c0-3.32-2.67-7.25-8-11.8z" />
+                </svg>
+              }
+            />
+          </div>
+        )}
+      </section>
+
+      {/* View toggle + active view */}
+      <section id="compare">
+        <ViewToggle active={view} onChange={setView} />
+        <div className="mt-6">
+          {view === "personal" && <PersonalScale />}
+          {view === "national" && <NationalScale />}
+          {view === "opportunity" && <OpportunityCostSection />}
         </div>
-      </main>
+      </section>
+
+      {/* Always visible sections */}
+      <TrendsOverTime />
+      <LiveGrid />
+      <ModelEfficiency />
+      <CompanyComparison />
     </div>
   );
 }

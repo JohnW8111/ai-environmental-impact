@@ -1,0 +1,27 @@
+{
+  "description": "Major cloud data center locations with approximate coordinates. Sources: Company data center pages, public reporting.",
+  "source_urls": [
+    "https://cloud.google.com/about/locations",
+    "https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies",
+    "https://aws.amazon.com/about-aws/global-infrastructure/"
+  ],
+  "last_updated": "2025-06-01",
+  "locations": [
+    { "name": "Northern Virginia (Ashburn)", "provider": "multi", "lat": 39.04, "lng": -77.49, "capacity": "largest", "region": "US East" },
+    { "name": "Dallas/Fort Worth", "provider": "multi", "lat": 32.90, "lng": -97.04, "capacity": "large", "region": "US Central" },
+    { "name": "The Dalles, Oregon", "provider": "google", "lat": 45.60, "lng": -121.18, "capacity": "large", "region": "US West" },
+    { "name": "Quincy, Washington", "provider": "microsoft", "lat": 47.23, "lng": -119.85, "capacity": "large", "region": "US West" },
+    { "name": "Phoenix, Arizona", "provider": "multi", "lat": 33.45, "lng": -112.07, "capacity": "large", "region": "US West" },
+    { "name": "Council Bluffs, Iowa", "provider": "google", "lat": 41.26, "lng": -95.86, "capacity": "large", "region": "US Central" },
+    { "name": "Dublin, Ireland", "provider": "multi", "lat": 53.35, "lng": -6.26, "capacity": "large", "region": "Europe" },
+    { "name": "Amsterdam, Netherlands", "provider": "multi", "lat": 52.37, "lng": 4.90, "capacity": "large", "region": "Europe" },
+    { "name": "Frankfurt, Germany", "provider": "multi", "lat": 50.11, "lng": 8.68, "capacity": "large", "region": "Europe" },
+    { "name": "London, UK", "provider": "multi", "lat": 51.51, "lng": -0.13, "capacity": "medium", "region": "Europe" },
+    { "name": "Singapore", "provider": "multi", "lat": 1.35, "lng": 103.82, "capacity": "large", "region": "Asia Pacific" },
+    { "name": "Tokyo, Japan", "provider": "multi", "lat": 35.68, "lng": 139.69, "capacity": "large", "region": "Asia Pacific" },
+    { "name": "Sydney, Australia", "provider": "multi", "lat": -33.87, "lng": 151.21, "capacity": "medium", "region": "Asia Pacific" },
+    { "name": "Mumbai, India", "provider": "multi", "lat": 19.08, "lng": 72.88, "capacity": "medium", "region": "Asia Pacific" },
+    { "name": "São Paulo, Brazil", "provider": "multi", "lat": -23.55, "lng": -46.63, "capacity": "medium", "region": "South America" },
+    { "name": "Stockholm, Sweden", "provider": "multi", "lat": 59.33, "lng": 18.07, "capacity": "medium", "region": "Europe" }
+  ]
+}

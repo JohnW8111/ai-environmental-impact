@@ -1,0 +1,23 @@
+{
+  "description": "Global data center electricity consumption (TWh). Source: IEA World Energy Outlook 2025, Energy and AI report.",
+  "source_url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+  "last_updated": "2025-10-01",
+  "data": [
+    { "year": 2020, "total_dc_twh": 260, "ai_share_twh": 15, "projected": false },
+    { "year": 2021, "total_dc_twh": 280, "ai_share_twh": 20, "projected": false },
+    { "year": 2022, "total_dc_twh": 330, "ai_share_twh": 30, "projected": false },
+    { "year": 2023, "total_dc_twh": 415, "ai_share_twh": 40, "projected": false },
+    { "year": 2024, "total_dc_twh": 500, "ai_share_twh": 67, "projected": false },
+    { "year": 2025, "total_dc_twh": 580, "ai_share_twh": 100, "projected": true },
+    { "year": 2026, "total_dc_twh": 685, "ai_share_twh": 150, "projected": true },
+    { "year": 2027, "total_dc_twh": 760, "ai_share_twh": 210, "projected": true },
+    { "year": 2028, "total_dc_twh": 830, "ai_share_twh": 270, "projected": true },
+    { "year": 2029, "total_dc_twh": 890, "ai_share_twh": 330, "projected": true },
+    { "year": 2030, "total_dc_twh": 945, "ai_share_twh": 400, "projected": true }
+  ],
+  "projections": {
+    "low_2030_twh": 620,
+    "base_2030_twh": 945,
+    "high_2030_twh": 1050
+  }
+}

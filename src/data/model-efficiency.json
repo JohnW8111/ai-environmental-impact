@@ -1,0 +1,21 @@
+{
+  "description": "AI model energy efficiency ratings. Source: Hugging Face AI Energy Score leaderboard.",
+  "source_url": "https://huggingface.github.io/AIEnergyScore/",
+  "last_updated": "2025-06-01",
+  "methodology": "GPU energy consumption measured in Wh per 1,000 queries on NVIDIA H100. Rating: 1-5 stars (5 = most efficient).",
+  "models": [
+    { "name": "GPT-4o", "provider": "OpenAI", "task": "Text Generation", "wh_per_1k": 220, "rating": 2 },
+    { "name": "GPT-4o-mini", "provider": "OpenAI", "task": "Text Generation", "wh_per_1k": 45, "rating": 4 },
+    { "name": "Claude 3.5 Sonnet", "provider": "Anthropic", "task": "Text Generation", "wh_per_1k": 150, "rating": 3 },
+    { "name": "Claude 3 Haiku", "provider": "Anthropic", "task": "Text Generation", "wh_per_1k": 30, "rating": 5 },
+    { "name": "Gemini 1.5 Pro", "provider": "Google", "task": "Text Generation", "wh_per_1k": 180, "rating": 2 },
+    { "name": "Gemini 1.5 Flash", "provider": "Google", "task": "Text Generation", "wh_per_1k": 40, "rating": 4 },
+    { "name": "Llama 3.1 70B", "provider": "Meta", "task": "Text Generation", "wh_per_1k": 120, "rating": 3 },
+    { "name": "Llama 3.1 8B", "provider": "Meta", "task": "Text Generation", "wh_per_1k": 18, "rating": 5 },
+    { "name": "Mistral Large", "provider": "Mistral", "task": "Text Generation", "wh_per_1k": 160, "rating": 2 },
+    { "name": "Mistral 7B", "provider": "Mistral", "task": "Text Generation", "wh_per_1k": 15, "rating": 5 },
+    { "name": "DALL-E 3", "provider": "OpenAI", "task": "Image Generation", "wh_per_1k": 3200, "rating": 1 },
+    { "name": "Stable Diffusion XL", "provider": "Stability AI", "task": "Image Generation", "wh_per_1k": 800, "rating": 2 },
+    { "name": "Whisper Large v3", "provider": "OpenAI", "task": "Speech Recognition", "wh_per_1k": 95, "rating": 3 }
+  ]
+}
